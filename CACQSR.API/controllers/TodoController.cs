@@ -1,5 +1,4 @@
-using CACQSR.APPLACTION.modules.Todos.Commands;
-using CACQSR.APPLACTION.modules.Todos.Common;
+using CACQSR.APPLACTION.modules.Todos.Commands.CreateTodo;
 using CACQSR.APPLACTION.modules.Todos.Queries.GetAllTodos;
 using CACQSR.APPLACTION.modules.Todos.Queries.GetTodoById;
 using MediatR;
@@ -29,7 +28,7 @@ namespace CACQSR.API.controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create(CreateTodoPayload command, CancellationToken cancellationToken)
+        public async Task<IActionResult> Create(CreateTodoCommand command, CancellationToken cancellationToken)
         {
             var todoId = await _mediator.Send(command, cancellationToken);
             return Ok(new { id = todoId });

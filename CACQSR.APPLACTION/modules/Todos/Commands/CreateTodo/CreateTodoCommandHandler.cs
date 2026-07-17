@@ -2,7 +2,7 @@ using CACQSR.APPLACTION.Interfaces;
 using CACQSR.DOMAIN.Entities;
 using MediatR;
 
-namespace CACQSR.APPLACTION.modules.Todos.Commands
+namespace CACQSR.APPLACTION.modules.Todos.Commands.CreateTodo
 {
     public class CreateTodoCommandHandler(IAppDbContext context) : IRequestHandler<CreateTodoCommand, Guid>
     {
