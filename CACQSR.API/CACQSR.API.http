@@ -1,0 +1,6 @@
+@CACQSR.API_HostAddress = https://localhost:7108
+
+GET {{CACQSR.API_HostAddress}}/api/Todo
+Accept: application/json
+
+###

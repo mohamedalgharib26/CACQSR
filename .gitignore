@@ -1,0 +1,9 @@
+## Visual Studio Temp Files and Build Outputs
+[Db]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+
+CACQSR.API/appsettings.Development.json
